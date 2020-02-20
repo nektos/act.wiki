@@ -1,0 +1,9 @@
+git clone https://github.com/cplee/github-actions-demo
+cd github-actions-demo
+clear
+tree -aI .git
+cat .github/workflows/main.yml
+act -l
+clear
+act -n
+act

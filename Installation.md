@@ -1,5 +1,3 @@
-# Installation
-
 ## Necessary prerequisites for running `act`
 
 `act` depends on `docker` to run workflows.

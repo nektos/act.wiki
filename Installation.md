@@ -1,0 +1,137 @@
+# Installation
+
+## Necessary prerequisites for running `act`
+
+`act` depends on `docker` to run workflows.
+
+If you are using macOS, please be sure to follow the steps outlined in [Docker Docs for how to install Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/install/).
+
+If you are using Windows, please follow steps for [installing Docker Desktop on Windows](https://docs.docker.com/docker-for-windows/install/).
+
+If you are using Linux, you will need to [install Docker Engine](https://docs.docker.com/engine/install/).
+
+`act` is currently not supported with `podman` or other container backends (it might work, but it's not guaranteed). Please see [#303](https://github.com/nektos/act/issues/303) for updates.
+
+## Installation through package managers
+
+### Package status
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
+
+### [Homebrew](https://brew.sh/) (Linux/macOS)
+
+[![homebrew version](https://img.shields.io/homebrew/v/act)](https://github.com/Homebrew/homebrew-core/blob/master/Formula/act.rb)
+
+```shell
+
+brew install act
+
+```
+
+or if you want to install version based on latest commit, you can run below (it requires compiler to be installed installed but Homebrew will suggest you how to install it, if you don't have it):
+
+```shell
+
+brew install act --HEAD
+
+```
+
+### [MacPorts](https://www.macports.org) (macOS)
+
+```shell
+
+sudo port install act
+
+```
+
+### [Chocolatey](https://chocolatey.org/) (Windows)
+
+[![choco-shield](https://img.shields.io/chocolatey/v/act-cli)](https://community.chocolatey.org/packages/act-cli)
+
+```shell
+
+choco install act-cli
+
+```
+
+### [Scoop](https://scoop.sh/) (Windows)
+
+[![scoop-shield](https://img.shields.io/scoop/v/act)](https://github.com/ScoopInstaller/Main/blob/master/bucket/act.json)
+
+```shell
+
+scoop install act
+
+```
+
+### [AUR](https://aur.archlinux.org/packages/act/) (Linux)
+
+[![aur-shield](https://img.shields.io/aur/version/act)](https://aur.archlinux.org/packages/act/)
+
+```shell
+
+yay -S act
+
+```
+
+### [Nix](https://nixos.org) (Linux/macOS)
+
+[Nix recipe](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/tools/misc/act/default.nix)
+
+Global install:
+
+```sh
+
+nix-env -iA nixpkgs.act
+
+```
+
+or through `nix-shell`:
+
+```sh
+
+nix-shell -p act
+
+```
+
+### [Go](https://golang.org) (multiple platforms)
+
+If you have Go 1.16+, you can install latest released version of `act` directly from source by running:
+
+```sh
+
+go install github.com/nektos/act@latest
+
+```
+
+or if you want to install latest unreleased version:
+
+```sh
+
+go install github.com/nektos/act@master
+
+```
+
+If you want a smaller binary size, run above commands with `-ldflags="-s -w"`
+
+```sh
+
+go install -ldflags="-s -w" github.com/nektos/act@...
+
+```
+
+## Other install options
+
+### Bash script
+
+Run this command in your terminal to install **latest released version**:
+
+```shell
+
+curl https://raw.githubusercontent.com/nektos/act/master/install.sh | sudo bash
+
+```
+
+### Manual download
+
+Download the [latest release](https://github.com/nektos/act/releases/latest) and add the path to your binary into your PATH.

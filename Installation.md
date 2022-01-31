@@ -14,7 +14,7 @@ If you are using Linux, you will need to [install Docker Engine](https://docs.do
 
 ## Installation through package managers
 
-### Package status
+### Packaging status
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
 

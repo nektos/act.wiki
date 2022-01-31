@@ -1,0 +1,1 @@
+In case something is unclear or outdated, please create an [issue](https://github.com/nektos/act/issues/new?assignees=&labels=kind%2Fbug&template=issue_template.md&title=Issue%3A+%3Cshortly+describe+issue%3E).

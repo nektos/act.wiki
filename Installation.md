@@ -18,7 +18,7 @@ If you are using Linux, you will need to [install Docker Engine](https://docs.do
 
 ### [Homebrew](https://brew.sh/) (Linux/macOS)
 
-[![homebrew version](https://img.shields.io/homebrew/v/act)](https://github.com/Homebrew/homebrew-core/blob/master/Formula/act.rb)
+[![Homebrew package](https://repology.org/badge/version-for-repo/homebrew/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
 
 ```shell
 
@@ -36,6 +36,8 @@ brew install act --HEAD
 
 ### [MacPorts](https://www.macports.org) (macOS)
 
+[![MacPorts package](https://repology.org/badge/version-for-repo/macports/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
+
 ```shell
 
 sudo port install act
@@ -44,7 +46,7 @@ sudo port install act
 
 ### [Chocolatey](https://chocolatey.org/) (Windows)
 
-[![choco-shield](https://img.shields.io/chocolatey/v/act-cli)](https://community.chocolatey.org/packages/act-cli)
+[![Chocolatey package](https://repology.org/badge/version-for-repo/chocolatey/act-cli.svg)](https://repology.org/project/act-cli/versions)
 
 ```shell
 
@@ -54,7 +56,7 @@ choco install act-cli
 
 ### [Scoop](https://scoop.sh/) (Windows)
 
-[![scoop-shield](https://img.shields.io/scoop/v/act)](https://github.com/ScoopInstaller/Main/blob/master/bucket/act.json)
+[![Scoop package](https://repology.org/badge/version-for-repo/scoop/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
 
 ```shell
 
@@ -64,7 +66,7 @@ scoop install act
 
 ### [AUR](https://aur.archlinux.org/packages/act/) (Linux)
 
-[![aur-shield](https://img.shields.io/aur/version/act)](https://aur.archlinux.org/packages/act/)
+[![AUR package](https://repology.org/badge/version-for-repo/aur/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
 
 ```shell
 
@@ -74,7 +76,10 @@ yay -S act
 
 ### [Nix](https://nixos.org) (Linux/macOS)
 
-[Nix recipe](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/tools/misc/act/default.nix)
+[![nixpkgs stable 21.05 package](https://repology.org/badge/version-for-repo/nix_stable/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
+[![nixpkgs stable 21.11 package](https://repology.org/badge/version-for-repo/nix_stable_21_11/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
+[![nixpkgs unstable package](https://repology.org/badge/version-for-repo/nix_unstable/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
+
 
 Global install:
 
@@ -129,6 +134,8 @@ Run this command in your terminal to install **latest released version**:
 curl https://raw.githubusercontent.com/nektos/act/master/install.sh | sudo bash
 
 ```
+
+⚠ *Script can't install non-released versions* ⚠
 
 ### Manual download
 

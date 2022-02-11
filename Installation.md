@@ -74,6 +74,13 @@ yay -S act
 
 ```
 
+### [COPR](https://copr.fedorainfracloud.org/coprs/rubemlrm/act-cli/) (Linux)
+
+```shell
+dnf copr enable rubemlrm/act-cli
+dnf install act-cli
+```
+
 ### [Nix](https://nixos.org) (Linux/macOS)
 
 [![nixpkgs stable 21.05 package](https://repology.org/badge/version-for-repo/nix_stable/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)

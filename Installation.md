@@ -106,7 +106,8 @@ nix-shell -p act
 
 ### [Go](https://golang.org) (multiple platforms)
 
-If you have Go 1.16+, you can install latest released version of `act` directly from source by running:
+If you have Go 1.16+, you can install latest released version of `act` directly from source by running:  
+*This will use Go toolchain to build `act` from source!*
 
 ```sh
 
@@ -147,3 +148,15 @@ curl https://raw.githubusercontent.com/nektos/act/master/install.sh | sudo bash
 ### Manual download
 
 Download the [latest release](https://github.com/nektos/act/releases/latest) and add the path to your binary into your PATH.
+
+### Build from source
+
+Requires Go toolchain 1.16+
+
+```shell
+git clone https://github.com/nektos/act.git
+cd act/
+make build
+# OR
+go build -ldflags "-X main.version=$(shell git describe --tags --dirty --always | sed -e 's/^v//')" -o dist/local/act main.go 
+```

@@ -158,5 +158,5 @@ git clone https://github.com/nektos/act.git
 cd act/
 make build
 # OR
-go build -ldflags "-X main.version=$(shell git describe --tags --dirty --always | sed -e 's/^v//')" -o dist/local/act main.go 
+go build -ldflags "-X main.version=$(git describe --tags --dirty --always | sed -e 's/^v//')" -o dist/local/act main.go 
 ```

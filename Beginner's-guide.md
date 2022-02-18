@@ -77,3 +77,19 @@ When inserting sensitive data in your terminal, it might be saved as plain text 
 
 GitHub Actions provides `secrets.GITHUB_TOKEN` and `github.token` automatically, on which many actions rely. This is possible to do so in `act`, if you use set it as a secret (`GITHUB_TOKEN=ghp_...`).
 If your workflow fails with an error about `token`, it most likely requires `GITHUB_TOKEN` to be set up.
+
+## `.env`/`.secrets` files structure
+
+`.env` and `.secrets` files are using Ruby's gem [`dotenv`](https://github.com/bkeepers/dotenv) format through [`godotenv`](https://github.com/joho/godotenv) library
+
+Example:
+
+```shell
+export MY_ENV='value'
+PRIV_KEY="---...
+random text
+...---"
+SOME_VAR=SOME_VALUE
+```
+
+To see more examples, go to https://github.com/joho/godotenv/tree/v1.4.0/fixtures

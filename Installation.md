@@ -46,7 +46,7 @@ sudo port install act
 
 ### [Chocolatey](https://chocolatey.org/) (Windows)
 
-[![Chocolatey package](https://repology.org/badge/version-for-repo/chocolatey/act-cli.svg)](https://repology.org/project/act-cli/versions)
+[![Chocolatey package](https://repology.org/badge/version-for-repo/chocolatey/act-run-github-actions.svg)](https://repology.org/project/act-run-github-actions/versions)
 
 ```shell
 

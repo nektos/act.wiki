@@ -145,7 +145,7 @@ curl https://raw.githubusercontent.com/nektos/act/master/install.sh | sudo bash
 
 ⚠ *Script can't install non-released versions* ⚠
 
-### Manual download of prebuilt executable (All platforms)
+### Manual download of prebuilt executable (multiple platforms)
 
 Prebuilt executables for multiple platforms are available via [latest release](https://github.com/nektos/act/releases/latest) page.
 You can unpack and run them in terminal specifying full path or add them to one of the paths included in `PATH` environment variable.

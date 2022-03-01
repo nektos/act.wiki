@@ -32,7 +32,7 @@ To list all workflows for a given event, use `-l`/`--list`:
 act -l pull_request
 ```
 
-### Using `--eventpath`
+### Using event file to provide complete event payload
 
 If your workflow relies on passed event properties, you will have to provide required properties in the event file, example:
 

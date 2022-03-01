@@ -32,6 +32,33 @@ To list all workflows for a given event, use `-l`/`--list`:
 act -l pull_request
 ```
 
+### Using `--eventpath`
+
+If your workflow relies on passed event properties, you will have to provide required properties in the event file, example:
+
+> To partially simulate `pull_request` event, you to provide at least `head_ref` and `base_ref`. This values can be later accessed via `${{ github.event.pull_request.<...> }}`
+
+```json
+{
+  "pull_request": {
+    "head": {
+      "ref": "sample-head-ref"
+    },
+    "base": {
+      "ref": "sample-base-ref"
+    }
+  }
+}
+```
+
+> To partially simulate `push` event with a tag, you need to provide `ref` which will be accessible via `${{ github.event.ref }}`
+
+```json
+{
+  "ref": "refs/tags/this-is-a-tag"
+}
+```
+
 ## Workflows
 
 You can specify directory containing workflow files:

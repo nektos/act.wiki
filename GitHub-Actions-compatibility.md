@@ -32,7 +32,7 @@
       - [x] `name`
       - [ ] `permissions`
       - [x] `needs`
-      - [ ] `if`
+      - [x] `if`
       - [x] `runs-on`
       - [ ] `environment`
       - [ ] `concurrency`
@@ -46,9 +46,10 @@
         - [x] `id`
         - [x] `if`
         - [x] `name`
-        - [ ] `uses`
-        - [ ] `run`
-        - [ ] `shell`
+        - [x] `uses`
+          - composite actions 
+        - [x] `run`
+        - [x] `shell`
         - [ ] `with`
           - [ ] `with.args`
           - [ ] `with.entrypoint`
@@ -56,11 +57,12 @@
         - [ ] `continue-on-error`
         - [ ] `timeout-minutes`
       - [ ] `timeout-minutes`
-      - [ ] `strategy`
-        - [ ] `matrix`
-          - current matrix resolution does not match one on GHA
-          - [ ] `fail-fast`
-          - [ ] `max-parallel`
+      - [x] `strategy`
+        - [x] `matrix`
+          - current matrix resolution does not match one on GHA [#981](https://github.com/nektos/act/issues/981) [#573](https://github.com/nektos/act/issues/573) 
+          - [x] `fail-fast`
+            - won't actually fail fast
+          - [x] `max-parallel`
             - incomplete support [Issue #150](https://github.com/nektos/act/issues/158)
       - [ ] `continue-on-error`
       - [x] `container`

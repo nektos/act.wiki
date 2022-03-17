@@ -1,0 +1,2 @@
+- [Beginner's guide](https://github.com/nektos/act/wiki/Beginner's-guide)
+- [Installation options](https://github.com/nektos/act/wiki/Installation)

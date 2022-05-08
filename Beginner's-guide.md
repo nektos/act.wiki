@@ -113,9 +113,8 @@ Example:
 
 ```shell
 export MY_ENV='value'
-PRIV_KEY="---...
-random text
-...---"
+PRIV_KEY="---...\nrandom text\n...---"
+JSON="{\n\"name\": \"value\"\n}"
 SOME_VAR=SOME_VALUE
 ```
 
